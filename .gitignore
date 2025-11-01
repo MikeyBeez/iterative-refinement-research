@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Model checkpoints and data
+models/*.pt
+models/*.pth
+models/*.ckpt
+*.pt
+*.pth
+*.ckpt
+
+# Large datasets (download locally)
+data/
+*.tar.gz
+*.zip
+
+# Logs and outputs
+*.log
+logs/
+wandb/
+runs/
+results/*.png
+results/*.pdf
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Experiment outputs (keep structure, ignore contents)
+experiments/*/out/
+experiments/*/checkpoints/
+
+# Keep example files
+!results/example_results.md
+!models/README.md
